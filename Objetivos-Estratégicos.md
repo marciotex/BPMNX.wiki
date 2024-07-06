@@ -2,6 +2,8 @@
 
 afazer: incluir explicação aqui
 
+Como Projects não agrupam Milestones, usando esta página para agrupar. Cada milestone é um objetivo estratégico de um dos 3 tipos.
+
 ## Requisitos de Produto:
 * https://github.com/marciotex/BPMNX/milestone/1
 * https://github.com/marciotex/BPMNX/milestone/2
